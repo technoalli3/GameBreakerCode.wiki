@@ -8,7 +8,7 @@ This mod is configurable through the config files; all the different features ar
 
 ### What options do I have?
 
-All options are listed in the comments for each configurable value.
+All options are listed in the comments for each configurable value. For more details, check out the explanation section [here]("https://github.com/technoalli3/GameBreakerCode/wiki#configurations")
 
 ### What happens if I really goof up something?
 
