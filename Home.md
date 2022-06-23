@@ -18,6 +18,8 @@ Just delete the configuration file. This will create a new one with all the defa
 
 Inside your instance folder, there's another folder labeled `config`. Open that folder. You should see another folder labeled `gamebreaker`. Open that, and then open the file labeled `gamebreaker_config.toml`.
 
+<hr/>
+
 ## Configurations
 
 This section will elaborate on the different configuration options.
